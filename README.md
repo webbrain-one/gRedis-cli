@@ -1,3 +1,5 @@
+
+
 # gRedis-cli
 
 ## 介绍
@@ -51,7 +53,7 @@ windows 双击打开即可
    #### 辅助命令
   `keys * -only=string,hash limit=10 sort=asc`
   
-   1. only=string,hash 仅展示 string 和 hash 类型键,多种类型用 *,* 分割
+   1. only=string,hash 仅展示 string 和 hash 类型键,多种类型用逗号分割
    
    2. expect=string,hash 排除展示 string 和 hash 类型键,多种类型用 *,* 分割
    
@@ -95,5 +97,3 @@ windows 双击打开即可
 [命令行构建工具](https://github.com/AlecAivazis/survey)
 
 [golang表格构建工具](https://github.com/modood/table)
-    
-    
